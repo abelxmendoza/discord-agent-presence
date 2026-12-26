@@ -32,6 +32,14 @@ Watching Vibe Coding
 
 Works on **Linux, macOS and Windows** with Python 3.9+. No Discord setup needed.
 
+## Status (Dec 26, 2026)
+
+Last commit on `main`: Nov 21, 2026. No commits since then as of this date,
+
+The Nov 21 work fixed macOS window permissions resetting after Python updates: the login service now runs Python through a small native launcher app, *Agent Presence Agent*, with a fixed bundle ID, so macOS Accessibility/Automation permission stays attached to the launcher instead of to a versioned Python binary (details under Install below). The same round fixed the Windows test suite and the Python 3.9 Linux CI job. Before that, Oct 29 added multi-device presence: per-machine status files, a consumer merge, and a union streak across linked computers (see "Several computers").
+
+Installers: the macOS `.dmg` and Windows `.exe` linked below are the current install path. Neither is code-signed/notarized yet, so the first-run warnings described under Install still apply. The card shown above is an illustrative example of the format, not a measured result.
+
 ## Install
 
 **macOS:** [**⬇ Download AgentPresence-macOS.dmg**](https://github.com/abelxmendoza/discord-agent-presence/releases/latest/download/AgentPresence-macOS.dmg), open it and
